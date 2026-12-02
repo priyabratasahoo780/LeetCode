@@ -7,6 +7,7 @@ Leetcode
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/priyabratasahoo780/LeetCode/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/priyabratasahoo780/LeetCode/tree/main/0009-palindrome-number/) | Easy |
+| [0367-valid-perfect-square](https://github.com/priyabratasahoo780/LeetCode/tree/main/0367-valid-perfect-square/) | Easy |
 | [0836-rectangle-overlap](https://github.com/priyabratasahoo780/LeetCode/tree/main/0836-rectangle-overlap/) | Easy |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/priyabratasahoo780/LeetCode/tree/main/2481-minimum-cuts-to-divide-a-circle/) | Easy |
 | [3232-find-if-digit-game-can-be-won](https://github.com/priyabratasahoo780/LeetCode/tree/main/3232-find-if-digit-game-can-be-won/) | Easy |
@@ -127,4 +128,8 @@ Leetcode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/priyabratasahoo780/LeetCode/tree/main/0053-maximum-subarray/) | Medium |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0367-valid-perfect-square](https://github.com/priyabratasahoo780/LeetCode/tree/main/0367-valid-perfect-square/) | Easy |
 <!---LeetCode Topics End-->
