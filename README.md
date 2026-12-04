@@ -47,6 +47,7 @@ Leetcode
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/priyabratasahoo780/LeetCode/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/priyabratasahoo780/LeetCode/tree/main/1974-minimum-time-to-type-word-using-special-typewriter/) | Easy |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/priyabratasahoo780/LeetCode/tree/main/2744-find-maximum-number-of-string-pairs/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/priyabratasahoo780/LeetCode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -64,6 +65,7 @@ Leetcode
 | [0142-linked-list-cycle-ii](https://github.com/priyabratasahoo780/LeetCode/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0143-reorder-list](https://github.com/priyabratasahoo780/LeetCode/tree/main/0143-reorder-list/) | Medium |
 | [0283-move-zeroes](https://github.com/priyabratasahoo780/LeetCode/tree/main/0283-move-zeroes/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/priyabratasahoo780/LeetCode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
