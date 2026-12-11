@@ -7,6 +7,7 @@ Leetcode
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/priyabratasahoo780/LeetCode/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/priyabratasahoo780/LeetCode/tree/main/0009-palindrome-number/) | Easy |
+| [0013-roman-to-integer](https://github.com/priyabratasahoo780/LeetCode/tree/main/0013-roman-to-integer/) | Easy |
 | [0367-valid-perfect-square](https://github.com/priyabratasahoo780/LeetCode/tree/main/0367-valid-perfect-square/) | Easy |
 | [0836-rectangle-overlap](https://github.com/priyabratasahoo780/LeetCode/tree/main/0836-rectangle-overlap/) | Easy |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/priyabratasahoo780/LeetCode/tree/main/2481-minimum-cuts-to-divide-a-circle/) | Easy |
@@ -37,12 +38,14 @@ Leetcode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/priyabratasahoo780/LeetCode/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0013-roman-to-integer](https://github.com/priyabratasahoo780/LeetCode/tree/main/0013-roman-to-integer/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/priyabratasahoo780/LeetCode/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/priyabratasahoo780/LeetCode/tree/main/2744-find-maximum-number-of-string-pairs/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/priyabratasahoo780/LeetCode/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0013-roman-to-integer](https://github.com/priyabratasahoo780/LeetCode/tree/main/0013-roman-to-integer/) | Easy |
 | [0020-valid-parentheses](https://github.com/priyabratasahoo780/LeetCode/tree/main/0020-valid-parentheses/) | Easy |
 | [1544-make-the-string-great](https://github.com/priyabratasahoo780/LeetCode/tree/main/1544-make-the-string-great/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/priyabratasahoo780/LeetCode/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
