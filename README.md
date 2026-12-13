@@ -29,6 +29,7 @@ Leetcode
 | [0164-maximum-gap](https://github.com/priyabratasahoo780/LeetCode/tree/main/0164-maximum-gap/) | Medium |
 | [0283-move-zeroes](https://github.com/priyabratasahoo780/LeetCode/tree/main/0283-move-zeroes/) | Easy |
 | [0414-third-maximum-number](https://github.com/priyabratasahoo780/LeetCode/tree/main/0414-third-maximum-number/) | Easy |
+| [0605-can-place-flowers](https://github.com/priyabratasahoo780/LeetCode/tree/main/0605-can-place-flowers/) | Easy |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/priyabratasahoo780/LeetCode/tree/main/2744-find-maximum-number-of-string-pairs/) | Easy |
 | [3232-find-if-digit-game-can-be-won](https://github.com/priyabratasahoo780/LeetCode/tree/main/3232-find-if-digit-game-can-be-won/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/priyabratasahoo780/LeetCode/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
@@ -75,6 +76,7 @@ Leetcode
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/priyabratasahoo780/LeetCode/tree/main/0011-container-with-most-water/) | Medium |
 | [0134-gas-station](https://github.com/priyabratasahoo780/LeetCode/tree/main/0134-gas-station/) | Medium |
+| [0605-can-place-flowers](https://github.com/priyabratasahoo780/LeetCode/tree/main/0605-can-place-flowers/) | Easy |
 | [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/priyabratasahoo780/LeetCode/tree/main/1974-minimum-time-to-type-word-using-special-typewriter/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
