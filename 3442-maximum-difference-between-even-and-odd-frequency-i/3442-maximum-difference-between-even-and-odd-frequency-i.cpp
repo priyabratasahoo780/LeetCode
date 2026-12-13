@@ -2,7 +2,8 @@ class Solution {
 public:
     int maxDifference(string s) {
         int maxiOdd = INT_MIN;
-        int maxiEven = INT_MAX;   
+        int minEven = INT_MAX;
+    
         unordered_map<char,int>st;
 
         for(char ch: s){
@@ -12,13 +13,13 @@ public:
         for(auto &it: st){
             int a = it.second;
                if(a%2 == 0){
-              maxiEven = min(maxiEven, a);
+              minEven = min(minEven, a);
         }
              else if(a%2 != 0){
               maxiOdd = max(maxiOdd, a);
         }
         }
-         return maxiOdd - maxiEven;
+         return maxiOdd - minEven;
     }
 };
 
