@@ -42,6 +42,7 @@ Leetcode
 | [0013-roman-to-integer](https://github.com/priyabratasahoo780/LeetCode/tree/main/0013-roman-to-integer/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/priyabratasahoo780/LeetCode/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/priyabratasahoo780/LeetCode/tree/main/2744-find-maximum-number-of-string-pairs/) | Easy |
+| [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/priyabratasahoo780/LeetCode/tree/main/3442-maximum-difference-between-even-and-odd-frequency-i/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -52,6 +53,7 @@ Leetcode
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/priyabratasahoo780/LeetCode/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/priyabratasahoo780/LeetCode/tree/main/1974-minimum-time-to-type-word-using-special-typewriter/) | Easy |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/priyabratasahoo780/LeetCode/tree/main/2744-find-maximum-number-of-string-pairs/) | Easy |
+| [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/priyabratasahoo780/LeetCode/tree/main/3442-maximum-difference-between-even-and-odd-frequency-i/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/priyabratasahoo780/LeetCode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
@@ -167,4 +169,8 @@ Leetcode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0098-validate-binary-search-tree](https://github.com/priyabratasahoo780/LeetCode/tree/main/0098-validate-binary-search-tree/) | Medium |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/priyabratasahoo780/LeetCode/tree/main/3442-maximum-difference-between-even-and-odd-frequency-i/) | Easy |
 <!---LeetCode Topics End-->
