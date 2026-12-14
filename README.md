@@ -10,6 +10,7 @@ Leetcode
 | [0013-roman-to-integer](https://github.com/priyabratasahoo780/LeetCode/tree/main/0013-roman-to-integer/) | Easy |
 | [0367-valid-perfect-square](https://github.com/priyabratasahoo780/LeetCode/tree/main/0367-valid-perfect-square/) | Easy |
 | [0836-rectangle-overlap](https://github.com/priyabratasahoo780/LeetCode/tree/main/0836-rectangle-overlap/) | Easy |
+| [0877-stone-game](https://github.com/priyabratasahoo780/LeetCode/tree/main/0877-stone-game/) | Medium |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/priyabratasahoo780/LeetCode/tree/main/2481-minimum-cuts-to-divide-a-circle/) | Easy |
 | [3232-find-if-digit-game-can-be-won](https://github.com/priyabratasahoo780/LeetCode/tree/main/3232-find-if-digit-game-can-be-won/) | Easy |
 | [3870-count-commas-in-range](https://github.com/priyabratasahoo780/LeetCode/tree/main/3870-count-commas-in-range/) | Easy |
@@ -30,6 +31,7 @@ Leetcode
 | [0283-move-zeroes](https://github.com/priyabratasahoo780/LeetCode/tree/main/0283-move-zeroes/) | Easy |
 | [0414-third-maximum-number](https://github.com/priyabratasahoo780/LeetCode/tree/main/0414-third-maximum-number/) | Easy |
 | [0605-can-place-flowers](https://github.com/priyabratasahoo780/LeetCode/tree/main/0605-can-place-flowers/) | Easy |
+| [0877-stone-game](https://github.com/priyabratasahoo780/LeetCode/tree/main/0877-stone-game/) | Medium |
 | [1052-grumpy-bookstore-owner](https://github.com/priyabratasahoo780/LeetCode/tree/main/1052-grumpy-bookstore-owner/) | Medium |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/priyabratasahoo780/LeetCode/tree/main/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | Medium |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/priyabratasahoo780/LeetCode/tree/main/2744-find-maximum-number-of-string-pairs/) | Easy |
@@ -147,6 +149,7 @@ Leetcode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/priyabratasahoo780/LeetCode/tree/main/0053-maximum-subarray/) | Medium |
+| [0877-stone-game](https://github.com/priyabratasahoo780/LeetCode/tree/main/0877-stone-game/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -177,4 +180,16 @@ Leetcode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/priyabratasahoo780/LeetCode/tree/main/3442-maximum-difference-between-even-and-odd-frequency-i/) | Easy |
+## Minimax
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0877-stone-game](https://github.com/priyabratasahoo780/LeetCode/tree/main/0877-stone-game/) | Medium |
+## Game Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0877-stone-game](https://github.com/priyabratasahoo780/LeetCode/tree/main/0877-stone-game/) | Medium |
+## Zero-Sum Game
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0877-stone-game](https://github.com/priyabratasahoo780/LeetCode/tree/main/0877-stone-game/) | Medium |
 <!---LeetCode Topics End-->
