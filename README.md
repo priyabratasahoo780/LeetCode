@@ -166,6 +166,7 @@ Leetcode
 | [0094-binary-tree-inorder-traversal](https://github.com/priyabratasahoo780/LeetCode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0098-validate-binary-search-tree](https://github.com/priyabratasahoo780/LeetCode/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0145-binary-tree-postorder-traversal](https://github.com/priyabratasahoo780/LeetCode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
+| [1971-find-if-path-exists-in-graph](https://github.com/priyabratasahoo780/LeetCode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -192,4 +193,16 @@ Leetcode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0877-stone-game](https://github.com/priyabratasahoo780/LeetCode/tree/main/0877-stone-game/) | Medium |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/priyabratasahoo780/LeetCode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/priyabratasahoo780/LeetCode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/priyabratasahoo780/LeetCode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 <!---LeetCode Topics End-->
