@@ -25,6 +25,7 @@ Leetcode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/priyabratasahoo780/LeetCode/tree/main/0011-container-with-most-water/) | Medium |
+| [0015-3sum](https://github.com/priyabratasahoo780/LeetCode/tree/main/0015-3sum/) | Medium |
 | [0053-maximum-subarray](https://github.com/priyabratasahoo780/LeetCode/tree/main/0053-maximum-subarray/) | Medium |
 | [0134-gas-station](https://github.com/priyabratasahoo780/LeetCode/tree/main/0134-gas-station/) | Medium |
 | [0164-maximum-gap](https://github.com/priyabratasahoo780/LeetCode/tree/main/0164-maximum-gap/) | Medium |
@@ -68,12 +69,14 @@ Leetcode
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/priyabratasahoo780/LeetCode/tree/main/0015-3sum/) | Medium |
 | [0164-maximum-gap](https://github.com/priyabratasahoo780/LeetCode/tree/main/0164-maximum-gap/) | Medium |
 | [0414-third-maximum-number](https://github.com/priyabratasahoo780/LeetCode/tree/main/0414-third-maximum-number/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/priyabratasahoo780/LeetCode/tree/main/0011-container-with-most-water/) | Medium |
+| [0015-3sum](https://github.com/priyabratasahoo780/LeetCode/tree/main/0015-3sum/) | Medium |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/priyabratasahoo780/LeetCode/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
 | [0142-linked-list-cycle-ii](https://github.com/priyabratasahoo780/LeetCode/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0143-reorder-list](https://github.com/priyabratasahoo780/LeetCode/tree/main/0143-reorder-list/) | Medium |
