@@ -163,6 +163,7 @@ Leetcode
 | [0094-binary-tree-inorder-traversal](https://github.com/priyabratasahoo780/LeetCode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0098-validate-binary-search-tree](https://github.com/priyabratasahoo780/LeetCode/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0145-binary-tree-postorder-traversal](https://github.com/priyabratasahoo780/LeetCode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
+| [0701-insert-into-a-binary-search-tree](https://github.com/priyabratasahoo780/LeetCode/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -176,10 +177,12 @@ Leetcode
 | [0094-binary-tree-inorder-traversal](https://github.com/priyabratasahoo780/LeetCode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0098-validate-binary-search-tree](https://github.com/priyabratasahoo780/LeetCode/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0145-binary-tree-postorder-traversal](https://github.com/priyabratasahoo780/LeetCode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
+| [0701-insert-into-a-binary-search-tree](https://github.com/priyabratasahoo780/LeetCode/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0098-validate-binary-search-tree](https://github.com/priyabratasahoo780/LeetCode/tree/main/0098-validate-binary-search-tree/) | Medium |
+| [0701-insert-into-a-binary-search-tree](https://github.com/priyabratasahoo780/LeetCode/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
