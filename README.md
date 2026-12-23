@@ -138,6 +138,7 @@ Leetcode
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0595-big-countries](https://github.com/priyabratasahoo780/LeetCode/tree/main/0595-big-countries/) | Easy |
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/priyabratasahoo780/LeetCode/tree/main/1141-user-activity-for-the-past-30-days-i/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
