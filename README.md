@@ -140,6 +140,7 @@ Leetcode
 | ------- | ------- |
 | [0584-find-customer-referee](https://github.com/priyabratasahoo780/LeetCode/tree/main/0584-find-customer-referee/) | Easy |
 | [0595-big-countries](https://github.com/priyabratasahoo780/LeetCode/tree/main/0595-big-countries/) | Easy |
+| [1068-product-sales-analysis-i](https://github.com/priyabratasahoo780/LeetCode/tree/main/1068-product-sales-analysis-i/) | Easy |
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/priyabratasahoo780/LeetCode/tree/main/1141-user-activity-for-the-past-30-days-i/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
